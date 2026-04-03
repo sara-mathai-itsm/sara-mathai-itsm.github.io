@@ -1,85 +1,266 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Sara Mathai | ITSM & Analytics</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sara Mathai | ITSM & Analytics Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 48px 36px;
+      border-radius: 20px;
+      margin-bottom: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p.role {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 18px;
+      color: #dbeafe;
+    }
+
+    .hero p.summary {
+      max-width: 800px;
+      font-size: 17px;
+      color: #e5e7eb;
+      margin-bottom: 24px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .card h2 {
+      font-size: 24px;
+      margin-bottom: 14px;
+      color: #111827;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-top: 14px;
+      margin-bottom: 8px;
+      color: #1e3a8a;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 30px;
+      margin: 34px 0 18px;
+      color: #111827;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      border-top: 5px solid #2563eb;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+      color: #111827;
+    }
+
+    .project-card p {
+      margin-bottom: 14px;
+      color: #4b5563;
+    }
+
+    .project-card a {
+      color: #2563eb;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer {
+      text-align: center;
+      color: #6b7280;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero p.role {
+        font-size: 18px;
+      }
+    }
+  </style>
 </head>
+<body>
+  <div class="container">
 
-<body style="font-family: Arial; margin: 40px; max-width: 900px;">
+    <section class="hero">
+      <h1>Sara Mathai</h1>
+      <p class="role">IT Service Management | Change & Problem Management | Risk & Service Analytics | ITIL 4</p>
+      <p class="summary">
+        IT Service Management professional with 5+ years of experience in multinational enterprise environments, specializing in change governance, incident management, service analytics, and risk reporting. I use data and structured analysis to improve IT operations, strengthen governance, and support decision-making.
+      </p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="https://github.com/sara-mathai-itsm" target="_blank">GitHub</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/sara-mathai/" target="_blank">LinkedIn</a>
+        <a class="btn btn-secondary" href="mailto:sara.mathai0898@gmail.com">Email Me</a>
+      </div>
+    </section>
 
-  <h1>Sara Mathai</h1>
-  <p><b>IT Service Management | Risk & Service Analytics | ITIL 4</b></p>
+    <div class="grid">
+      <section class="card">
+        <h2>About Me</h2>
+        <p>
+          I bring experience across change governance, CAB coordination, incident and problem management, KPI/SLA reporting, and enterprise risk support. My background combines IT operations with analytics, allowing me to translate service data into actionable insights.
+        </p>
+      </section>
 
-  <hr>
+      <section class="card">
+        <h2>Certifications</h2>
+        <ul>
+          <li>ITIL 4 Foundation</li>
+          <li>MTA (Networking, Security, Cloud)</li>
+          <li>CCNA Trained</li>
+          <li>RHCSA Trained</li>
+        </ul>
+      </section>
+    </div>
 
-  <h2>About Me</h2>
-  <p>
-  IT Service Management professional with 5+ years of experience in multinational enterprise environments,
-  specializing in change governance, incident management, and service analytics.
-  </p>
+    <div class="grid">
+      <section class="card">
+        <h2>Professional Experience</h2>
+        <h3>ITSM & Change Management</h3>
+        <ul>
+          <li>Led CAB coordination and supported risk-aware change execution</li>
+          <li>Managed incident and problem processes to improve service stability</li>
+          <li>Performed root cause analysis to reduce recurring operational issues</li>
+          <li>Tracked KPIs and SLAs to monitor service quality and performance</li>
+        </ul>
 
-  <p>
-  I leverage data and analytics to improve service performance, strengthen risk controls,
-  and enable data-driven decision-making across IT operations.
-  </p>
+        <h3>Risk & Governance</h3>
+        <ul>
+          <li>Supported enterprise risk assessment and vulnerability management activities</li>
+          <li>Contributed to compliance reporting and governance visibility</li>
+          <li>Helped improve operational readiness across IT service environments</li>
+        </ul>
+      </section>
 
-  <hr>
+      <section class="card">
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>ITSM:</strong> Change, Incident, Problem Management, Service Operations</li>
+          <li><strong>Analytics:</strong> KPI/SLA Reporting, Trend Analysis, RCA</li>
+          <li><strong>Tools:</strong> ServiceNow, Remedy, JIRA, QRadar</li>
+          <li><strong>Data:</strong> Python, SQL, Power BI, Excel</li>
+          <li><strong>Domain:</strong> Risk Assessment, Vulnerability Management, Governance Reporting</li>
+        </ul>
+      </section>
+    </div>
 
-  <h2>Professional Experience</h2>
+    <h2 class="section-title">Selected Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>IT Operations Risk Analysis</h3>
+        <p>
+          Enterprise risk analysis project using ERM principles, Excel-based risk scoring, and Python-based evaluation to assess operational and strategic risks.
+        </p>
+        <a href="https://github.com/sara-mathai-itsm/risk-analysis-it-operations" target="_blank">View Project →</a>
+      </div>
 
-  <p><b>IT Service Management / Change Management</b></p>
-  <ul>
-    <li>Led CAB coordination and change governance processes in enterprise environments</li>
-    <li>Managed incident and problem resolution to ensure service stability</li>
-    <li>Performed root cause analysis (RCA) to reduce recurring issues</li>
-    <li>Tracked KPIs and SLAs to monitor service performance</li>
-  </ul>
+      <div class="project-card">
+        <h3>Job Application Tracker (SQL)</h3>
+        <p>
+          SQL-based system designed to manage and analyze job applications, interview stages, and hiring outcomes through structured relational modeling.
+        </p>
+        <a href="https://github.com/sara-mathai-itsm/job-application-tracker-sql" target="_blank">View Project →</a>
+      </div>
+    </div>
 
-  <p><b>Risk & Governance</b></p>
-  <ul>
-    <li>Conducted risk assessments and supported vulnerability management initiatives</li>
-    <li>Ensured compliance with IT governance and operational standards</li>
-    <li>Supported reporting and audit readiness for enterprise IT operations</li>
-  </ul>
-
-  <hr>
-
-  <h2>Skills</h2>
-  <ul>
-    <li>ITSM (ITIL 4): Change, Incident, Problem Management</li>
-    <li>Service Analytics: KPI/SLA Reporting, Trend Analysis, RCA</li>
-    <li>Tools: ServiceNow, Remedy, JIRA, QRadar</li>
-    <li>Data: Python, SQL, Power BI, Excel</li>
-  </ul>
-
-  <hr>
-
-  <h2>Certifications</h2>
-  <ul>
-    <li>ITIL 4 Foundation</li>
-  </ul>
-
-  <hr>
-
-  <h2>Selected Projects</h2>
-
-  <p><b>IT Operations Risk Analysis</b></p>
-  <p>
-  Enterprise risk analysis using ERM principles, risk scoring, and Python-based evaluation.
-  <br>
-  <a href="https://github.com/sara-mathai-itsm/risk-analysis-it-operations">View Project</a>
-  </p>
-
-  <p><b>Job Application Tracker (SQL)</b></p>
-  <p>
-  SQL-based system to track and analyze job applications and hiring trends.
-  <br>
-  <a href="https://github.com/sara-mathai-itsm/job-application-tracker-sql">View Project</a>
-  </p>
-
-  <hr>
-
-  <h2>Contact</h2>
-  <p>Email: sara.mathai0898@gmail.com</p>
-
+    <div class="footer">
+      © 2026 Sara Mathai | ITSM & Analytics Portfolio
+    </div>
+  </div>
 </body>
 </html>
